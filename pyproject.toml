@@ -25,3 +25,6 @@ python_functions = ["test_*"]
 include = [
     "src/orchestrated_agents/prompts/*.json",
 ]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/orchestrated_agents"]
